@@ -1,4 +1,4 @@
-package Day_19.Class_Task;
+package Day19;
 
 public class AnonymousClass {
     public void main(String[] args) {

@@ -1,4 +1,4 @@
-package Day_19.Class_Task;
+package Day19.Class_Task;
 
 interface flyable{
 //    public void takeoff();

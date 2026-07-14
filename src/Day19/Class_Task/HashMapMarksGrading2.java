@@ -1,18 +1,16 @@
-package Day_19.Class_Task;
-import java.util.Map;
-import java.util.HashMap;
+package Day19;
 import java.util.TreeMap;
 public class HashMapMarksGrading2 {
     public static void main(String[] args) {
         //Create a HashMap add Name, Mark values
 //        HashMap<String, Integer> hm = new HashMap<String, Integer>();
         TreeMap<String, Integer> hm = new TreeMap<String, Integer>();
-        hm.put("Shree", 97);
-        hm.put("Saravanan", 96);
-        hm.put("Deekchith", 94);
-        hm.put("Nilan", 92);
+        hm.put("vetri", 97);
+        hm.put("satheesh", 96);
+        hm.put("selva", 94);
+        hm.put("raja", 92);
         hm.put("Deek", 100);
-        System.out.println(hm.higherKey("Shree"));
+        System.out.println(hm.higherKey("vetri"));
 //        System.out.println(hm.entrySet());
 //        int min = 100;
 //        int max = 0;

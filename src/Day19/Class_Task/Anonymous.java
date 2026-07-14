@@ -1,6 +1,6 @@
-package Day_19.Class_Task;
+package Day19.Class_Task;
 
-public class Anonymous {
+public class  Anonymous {
     public static void main(String[] args) {
 //        Person p1 = new Person();
 //        p1.shout();
@@ -9,9 +9,9 @@ public class Anonymous {
         interface human{
             public void shout();
         }
-        String name = "sree";
+        String name = "vetri";
         System.out.println(name.toUpperCase());
-        System.out.println("sree".toUpperCase());
+        System.out.println("vetri".toUpperCase());
         human h = new human() {
             public void shout() {
                 System.out.println("Someone is Shouting");
@@ -25,7 +25,7 @@ class human{
     }
 }
 class Person{
-    String name = "Shree";
+    String name = "vetri";
     int age;
     public void shout(){
         System.out.println(name + " is Shouting");

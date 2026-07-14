@@ -1,4 +1,4 @@
-package Day_19.Class_Task;
+package Day19;
 
 //interface rbi{
 //    public void checkBalance(int a);
